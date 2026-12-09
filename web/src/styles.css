@@ -324,3 +324,7 @@ textarea { resize: vertical; }
 @media (max-width: 900px) { .split2, .board, .pcols { grid-template-columns: 1fr; } .hero-stat { align-items: center; text-align: center; width: 100%; } .week { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .week { grid-template-columns: 1fr; } .wday { min-height: 0; } .kpis.three { grid-template-columns: 1fr 1fr 1fr; } .facts { grid-template-columns: 100px 1fr; } .mini-bar { width: 80px; } .kiosk-body form { flex-direction: column; } .kiosk-flash h2 { font-size: 30px; } .pkpis { grid-template-columns: 1fr 1fr; } }
 .mini-bar .bar { flex: none; }
+@media (max-width: 640px) {
+  .list li:has(.end0) { flex-wrap: wrap; }
+  .list li .end0 { width: 100%; padding-inline-start: 48px; justify-content: flex-start; }
+}
