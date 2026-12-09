@@ -1,0 +1,71 @@
+1
+00:00:00,943 --> 00:00:04,452
+GymNest: the membership manager for gyms and fitness studios
+
+2
+00:00:04,452 --> 00:00:08,459
+The dashboard shows revenue, check-ins, overdue payments and today's classes
+
+3
+00:00:09,064 --> 00:00:12,868
+It flags who owes money and who hasn't visited in two weeks
+
+4
+00:00:13,288 --> 00:00:15,792
+Check-in: type a name, member code or the last 4 digits of a phone
+
+5
+00:00:16,909 --> 00:00:19,413
+Paid up, so one tap checks them in
+
+6
+00:00:21,500 --> 00:00:25,304
+Overdue members are stopped, with a shortcut to take their payment
+
+7
+00:00:25,872 --> 00:00:28,874
+Or scan the member's QR card with any camera
+
+8
+00:00:29,466 --> 00:00:35,237
+Kiosk mode turns a tablet into a self check-in screen
+
+9
+00:00:37,983 --> 00:00:42,187
+Member profiles: plan, renewal, visits, notes and one-tap WhatsApp, SMS or email reminders
+
+10
+00:00:42,861 --> 00:00:45,863
+Every member gets a printable QR card
+
+11
+00:00:46,295 --> 00:00:49,798
+Classes: weekly schedule, bookings and an automatic waitlist
+
+12
+00:00:50,335 --> 00:00:53,538
+Take attendance and mark no-shows in seconds
+
+13
+00:00:53,959 --> 00:00:58,163
+Payments: see who's overdue and who renews this week, and send friendly reminders
+
+14
+00:00:59,728 --> 00:01:03,531
+Record cash, card, ACH or Zelle. The renewal date moves forward automatically
+
+15
+00:01:04,583 --> 00:01:08,386
+Leads: follow up enquiries, book trials and sign people up in one step
+
+16
+00:01:08,800 --> 00:01:12,806
+Reports: a print-ready monthly PDF with revenue, retention and attendance
+
+17
+00:01:14,126 --> 00:01:18,931
+Ask GymNest answers from your own data, offline. Member names never leave the device
+
+18
+00:01:18,956 --> 00:01:23,460
+Windows, Mac, Linux, Android, iPhone and web, with full source code. GymNest, $45
