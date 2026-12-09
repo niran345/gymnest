@@ -1,0 +1,14 @@
+server:
+  port: ${PORT:8081}
+  max-http-request-header-size: 16KB
+spring:
+  servlet:
+    multipart:
+      enabled: false
+gymnest:
+  # Clients must send this value in the X-API-Key header. Leave empty only for local testing.
+  api-key: ${GYMNEST_API_KEY:}
+  cors-origins: ${CORS_ORIGINS:*}
+  data-dir: ${GYMNEST_DATA_DIR:./data}
+management:
+  endpoints.web.exposure.include: health,info

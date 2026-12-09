@@ -1,0 +1,12 @@
+{
+  "appId": "com.gymnest.app",
+  "appName": "GymNest",
+  "webDir": "www",
+  "backgroundColor": "#14171F",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
